@@ -13,3 +13,4 @@
 - [MReact-09](MReact-09) — цена useMemo
 - [MReact-10](MReact-10) — стабильный callback и memo
 - [MReact-11](MReact-11) — custom hook избранных курсов
+- [MReact-12](MReact-12) — review состояния небольшого dashboard
