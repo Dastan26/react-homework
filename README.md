@@ -9,3 +9,7 @@
 - [MReact-05](MReact-05) — карточка через композицию
 - [MReact-06](MReact-06) — управляемый и неуправляемый фильтр
 - [MReact-07](MReact-07) — контейнер каталога и представление
+- [MReact-08](MReact-08) — подъём состояния двух фильтров
+- [MReact-09](MReact-09) — цена useMemo
+- [MReact-10](MReact-10) — стабильный callback и memo
+- [MReact-11](MReact-11) — custom hook избранных курсов
